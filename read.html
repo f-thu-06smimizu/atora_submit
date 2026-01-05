@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atora | Path of Sages</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body class="read-page">
+
+<div class="wrapper-read fade-in">
+    <div class="recall-section">
+        <p class="recall-sub">USER PERSPECTIVE</p>
+        <p id="display_pain" class="recall-text"></p>
+    </div>
+
+    <div id="map"></div>
+
+    <div id="route_list" class="route-grid"></div>
+    
+    <footer class="read-footer" style="text-align: center; margin-top: 80px; padding-bottom: 40px;">
+        <a href="index.html" style="font-family: 'Montserrat'; font-size: 0.7rem; color: #999; letter-spacing: 0.3em; text-decoration: none; border-bottom: 0.5px solid #eee;">RETURN TO ORIGIN</a>
+    </footer>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
+
+<script>
+    // 画面が読み込まれたら初期化関数を実行
+    window.onload = initReadPage;
+</script>
+</body>
+</html>

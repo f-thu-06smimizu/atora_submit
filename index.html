@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atora | Preparation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="fade-in">
+
+<div class="main-wrapper">
+    <header class="top-label">Atora / Archive</header>
+
+    <main>
+        <h1>
+            旅に出る前に、<br>
+            心にある「澱」を言葉にする。
+        </h1>
+
+        <div class="input-area">
+            <textarea id="pain_point" placeholder=".................." required autofocus></textarea>
+        </div>
+
+        <div class="meta-info">
+            <span class="label">Theme</span>
+            <select id="category">
+                <option value="Existence">自己の在り方について</option>
+                <option value="Relation">他者との繋がりについて</option>
+                <option value="Labor">生業と社会について</option>
+            </select>
+        </div>
+
+        <div class="button-wrapper">
+            <button onclick="startJourney()" class="btn-enter">Begin Journey</button>
+        </div>
+    </main>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
